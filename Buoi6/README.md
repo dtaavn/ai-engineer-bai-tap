@@ -1,5 +1,7 @@
 # Buổi 6: Từ văn bản đến mô hình ngôn ngữ
 
+**Mới bắt đầu?** Đọc [GIAI_THICH_CHO_NGUOI_MOI.md](GIAI_THICH_CHO_NGUOI_MOI.md): giải thích từng phần cho người mới, kèm bảng đối chiếu slide Buổi 6 ↔ ô code trong notebook.
+
 **Notebook:** [01_tu_van_ban_den_mo_hinh_ngon_ngu.ipynb](01_tu_van_ban_den_mo_hinh_ngon_ngu.ipynb) — chạy đầy đủ trên Google Colab, GPU T4, 0 lỗi.
 
 ## Nội dung
