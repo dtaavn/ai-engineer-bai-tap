@@ -2,6 +2,8 @@
 
 **Notebook:** [01_tu_van_ban_den_mo_hinh_ngon_ngu.ipynb](01_tu_van_ban_den_mo_hinh_ngon_ngu.ipynb) — chạy đầy đủ trên Google Colab, GPU T4, 0 lỗi.
 
+Trong notebook, mỗi phần có ô **📖 Giải thích** (trước ô code: slide nói gì, code làm gì) và ô **🔎 Đọc kết quả** (sau ô code: các con số vừa in ra nghĩa là gì).
+
 ## Nội dung
 
 - **Phần A–E (theo đề):** văn bản → token → token ID → embedding → mô hình Gated Recurrent Unit (GRU) dự đoán token kế tiếp → sinh chuỗi bằng greedy và sampling → GRU trên bộ tin Reuters → so sánh với DistilGPT2 (mô hình Transformer huấn luyện sẵn) → semantic search (tìm kiếm theo nghĩa) bằng Sentence Transformer.
